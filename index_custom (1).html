@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reparație Chișinău - Service & Vânzări</title>
+  <meta name="description" content="Reparație tehnică de uz casnic, automagnetofoane auto, vânzări televizoare și camere de supraveghere în Chișinău.">
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; line-height:1.6; color:#333; }
+    header { background:#fff; padding:15px 30px; display:flex; justify-content:space-between; align-items:center;
+             border-bottom:3px solid #e3000f; position:fixed; top:0; width:100%; z-index:1000; }
+    header h1 { margin:0; font-size:22px; color:#004aad; }
+    nav a { margin:0 15px; text-decoration:none; color:#333; font-weight:bold; }
+    nav a:hover { color:#e3000f; }
+
+    .hero { background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+             url('https://www.depaservice.ro/sites/default/files/services_0.jpg') center/cover;
+            color:#fff; height:90vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:20px; }
+    .hero h2 { font-size:40px; margin-bottom:20px; color:#fff; }
+    .hero p { font-size:20px; max-width:700px; }
+
+    section { padding:80px 20px; max-width:1100px; margin:auto; }
+    section h2 { text-align:center; margin-bottom:40px; color:#004aad; font-size:30px; }
+
+    .about p { font-size:18px; text-align:center; }
+
+    .services { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .service { border:1px solid #ddd; border-radius:10px; overflow:hidden; box-shadow:0 2px 5px rgba(0,0,0,0.1); }
+    .service img { width:100%; height:200px; object-fit:cover; }
+    .service h3 { margin:10px; color:#e3000f; }
+    .service p { margin:10px; font-size:15px; }
+
+    .advantages { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; text-align:center; }
+    .adv { padding:20px; border-radius:10px; background:#f8f9fa; border:1px solid #ddd; }
+    .adv h3 { color:#004aad; margin-bottom:10px; }
+
+    .contact { text-align:center; }
+    .contact a { color:#e3000f; font-weight:bold; text-decoration:none; }
+    .contact a:hover { text-decoration:underline; }
+
+    footer { background:#004aad; color:#fff; text-align:center; padding:15px; margin-top:40px; }
+
+    /* Floating sticker */
+    .sticker { position:fixed; bottom:20px; right:20px; display:flex; flex-direction:column; gap:10px; z-index:1000; }
+    .sticker a img { width:50px; height:50px; border-radius:50%; box-shadow:0 2px 5px rgba(0,0,0,0.3); transition:transform 0.2s; }
+    .sticker a img:hover { transform:scale(1.1); }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Reparație Chișinău</h1>
+  <nav>
+    <a href="#about">Despre noi</a>
+    <a href="#services">Servicii</a>
+    <a href="#advantages">Avantaje</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Reparații rapide & Vânzări echipamente electronice</h2>
+  <p>Specializați în reparația automagnetofoanelor auto, televizoarelor, camerelor de supraveghere și tehnicii de uz casnic. Oferim soluții rapide și profesionale în Chișinău.</p>
+</div>
+
+<section id="about" class="about">
+  <h2>Despre noi</h2>
+  <p>Cu o experiență vastă în domeniul reparațiilor electronice, <strong>Reparație Chișinău</strong> oferă servicii de calitate și produse testate. Fie că e vorba de reparația tehnicii de uz casnic, automagnetofoane auto sau instalarea de camere de supraveghere, echipa noastră garantează satisfacție și profesionalism.</p>
+</section>
+
+<section id="services">
+  <h2>Servicii & Produse</h2>
+  <div class="services">
+    <div class="service">
+      <img src="https://i.ebayimg.com/images/g/wAUAAOSwXm9cXKA0/s-l400.jpg" alt="Televizor">
+      <h3>Vânzări Televizoare</h3>
+      <p>Televizoare moderne, calitate UHD 4K, branduri de top la prețuri accesibile.</p>
+    </div>
+    <div class="service">
+      <img src="https://www.cudetoate.ro/cdn/shop/files/set-4-camere-wifi-de-exterior-profesionale_5036.webp?v=1718890688" alt="Cameră de supraveghere">
+      <h3>Camere de supraveghere</h3>
+      <p>Sisteme de securitate pentru locuințe și afaceri, instalare rapidă și suport tehnic.</p>
+    </div>
+    <div class="service">
+      <img src="https://carmarket.md/files/sections/lg/8dd03738-9f2b-41bd-ad90-c28ec0b0b747.jpg" alt="Automagnitole">
+      <h3>Reparatie Automagnitole</h3>
+      <p>Diagnosticare și reparație pentru toate tipurile de magnetofoane și sisteme audio auto.</p>
+    </div>
+    <div class="service">
+      <img src="https://www.bomba-service.md/public/image/category/thumbs/version_list/d1545ca78c9725a521a58e360564e2c0.png" alt="Service tehnică de uz casnic">
+      <h3>Reparație tehnică de uz casnic</h3>
+      <p>Reparații pentru electrocasnice: frigidere, mașini de spălat, cuptoare și multe altele.</p>
+    </div>
+  </div>
+</section>
+
+<section id="advantages">
+  <h2>De ce să ne alegi</h2>
+  <div class="advantages">
+    <div class="adv"><h3>Garanție</h3><p>Oferim garanție pentru toate reparațiile și produsele vândute.</p></div>
+    <div class="adv"><h3>Profesionalism</h3><p>Tehnicieni calificați cu experiență în domeniu.</p></div>
+    <div class="adv"><h3>Service rapid</h3><p>Diagnosticare și reparație într-un timp scurt.</p></div>
+    <div class="adv"><h3>Piese originale</h3><p>Folosim doar componente testate și de calitate.</p></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p><strong>Telefon:</strong> <a href="tel:+37369178922">069178922</a></p>
+  <p><strong>Email:</strong> <a href="mailto:go2sanda11@gmail.com">go2sanda11@gmail.com</a></p>
+  <p><strong>Adresă:</strong> <a href="https://www.google.com/maps/search/?api=1&query=Chișinău,+strada+Ismail+2" target="_blank">Chișinău, strada Ismail 2</a></p>
+</section>
+
+<footer>
+  <p>&copy; 2025 Reparație Chișinău - Toate drepturile rezervate.</p>
+</footer>
+
+<!-- Sticker floating -->
+<div class="sticker">
+  <a href="https://wa.me/37369178922" target="_blank"><img src="https://img.icons8.com/color/48/000000/whatsapp.png" alt="WhatsApp"></a>
+  <a href="viber://chat?number=%2B37369178922"><img src="https://img.icons8.com/color/48/000000/viber.png" alt="Viber"></a>
+  <a href="https://t.me/69178922" target="_blank"><img src="https://img.icons8.com/color/48/000000/telegram-app.png" alt="Telegram"></a>
+</div>
+
+</body>
+</html>
